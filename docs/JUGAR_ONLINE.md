@@ -44,8 +44,8 @@ La partida empieza sola cuando estáis todos. Si falta alguien, quien la creó p
 | No tenéis todos la misma versión | Instalad todos la última de [Versiones](../../../releases/latest) |
 | Va lento | Opciones, **Calidad de los gráficos** |
 
-## Invitar a alguien a esta página
+## Quién puede ver esta página
 
-Es privada: solo la ve y la descarga quien esté invitado. El dueño entra en [Settings, Collaborators](../../../settings/access), pulsa **Add people** y escribe el usuario de GitHub de su amigo. El amigo acepta la invitación que le llega por correo.
+Es privada: solo la ve y la descarga quien haya invitado Mario. Si un amigo también la quiere, pedídselo a él.
 
 [Volver a la portada](../README.md)
