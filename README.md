@@ -5,6 +5,7 @@
 <a href="#criaturas">Criaturas</a> &nbsp;·&nbsp;
 <a href="#así-se-juega">Vídeos</a> &nbsp;·&nbsp;
 <a href="#los-sitios">Fotos</a> &nbsp;·&nbsp;
+<a href="#logros">Logros</a> &nbsp;·&nbsp;
 <a href="docs/COMO_JUGAR.md">Cómo se juega</a> &nbsp;·&nbsp;
 <a href="docs/JUGAR_ONLINE.md">Jugar online</a> &nbsp;·&nbsp;
 <a href="#descargar"><b>Descargar</b></a>
@@ -100,6 +101,12 @@ Los controles y los consejos están en [Cómo se juega](docs/COMO_JUGAR.md).
 </table>
 
 La lista completa está en [Los 33 niveles](docs/NIVELES.md).
+
+## Logros
+
+<img src="diseno/logros.jpg" alt="Dibujos de los logros">
+
+Son 55, seis de ellos secretos, y llegan con la versión 2.0. Míralos en [Logros](docs/LOGROS.md).
 
 ## Jugar con amigos
 
