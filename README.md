@@ -1,28 +1,50 @@
-<p align="center"><img src="fotos/portada.jpg" alt="Escape Friends Forever"></p>
-
-<h3 align="center">33 niveles. De uno a seis amigos. Nadie se queda.</h3>
+<p align="center"><img src="fotos/portada.jpg" alt="Escape Friends Forever: 33 niveles, de uno a seis amigos, nadie se queda"></p>
 
 <p align="center">
-<a href="../../releases/latest/download/Instalar_Escape_Friends_Forever.exe"><b>⬇ Descargar para Windows</b></a> &nbsp;·&nbsp;
-<a href="trailer/trailer.mp4">Tráiler</a> &nbsp;·&nbsp;
+<a href="#tráiler">Tráiler</a> &nbsp;·&nbsp;
+<a href="#criaturas">Criaturas</a> &nbsp;·&nbsp;
+<a href="#así-se-juega">Vídeos</a> &nbsp;·&nbsp;
+<a href="#los-sitios">Fotos</a> &nbsp;·&nbsp;
 <a href="docs/COMO_JUGAR.md">Cómo se juega</a> &nbsp;·&nbsp;
 <a href="docs/JUGAR_ONLINE.md">Jugar online</a> &nbsp;·&nbsp;
-<a href="docs/NIVELES.md">Los niveles</a>
+<a href="#descargar"><b>Descargar</b></a>
 </p>
 
-> La descarga actual es la 1.8, de uno a tres jugadores. La 1.9, hasta seis, se está terminando.
+Despertáis en un pasillo amarillo que zumba, con un traje, un casco y una linterna. Solo hay una dirección: abajo. Un aparcamiento hundido, un hotel que no acaba, un hospital donde alguien revisa los escondites. En cada nivel hay algo que resolver y algo que os busca. Y cuanto más bajáis, más se parece a vosotros.
 
-Terror cooperativo en primera persona. Despertáis en un pasillo amarillo que zumba, con un traje, un casco y una linterna. Hay que bajar nivel a nivel, resolver cada sitio juntos y no separarse demasiado, porque lo que os persigue se parece mucho a vosotros.
+<img src="diseno/cifras.jpg" alt="33 niveles, de 1 a 6 jugadores, 25 criaturas y 3 finales">
 
 ## Tráiler
 
-<a href="trailer/trailer.mp4"><img src="trailer/miniatura.jpg" alt="Ver el tráiler"></a>
+<a href="trailer/trailer.mp4"><img src="trailer/miniatura.jpg" alt="Ver el tráiler, 4 minutos y 36 segundos"></a>
 
-Si GitHub no lo reproduce, pulsa el botón de descargar de esa página. También está en [1080p](../../releases/download/trailer/Trailer_1080p.mp4) y en [2K](../../releases/download/trailer/Trailer_2K.mp4) (1 GB).
+Para verlo en grande: [1080p](../../releases/download/trailer/Trailer_1080p.mp4) o [2K](../../releases/download/trailer/Trailer_2K.mp4) (1 GB).
 
-## Muestras
+## Criaturas
 
-Grabadas dentro del juego. Pulsa una para ver el vídeo entero.
+<img src="diseno/persigue.jpg" alt="Lo que os persigue. Cada criatura tiene su regla.">
+
+<table>
+<tr>
+<td width="33%"><img src="criaturas/animador.jpg" alt="El Animador"></td>
+<td width="33%"><img src="criaturas/celador.jpg" alt="El Celador"></td>
+<td width="33%"><img src="criaturas/largo.jpg" alt="El Largo"></td>
+</tr>
+<tr>
+<td width="33%"><img src="criaturas/camarera.jpg" alt="La Camarera"></td>
+<td width="33%"><img src="criaturas/azafata.jpg" alt="La Azafata"></td>
+<td width="33%"><img src="criaturas/escucha.jpg" alt="El Que Escucha"></td>
+</tr>
+<tr>
+<td width="33%"><img src="criaturas/colgado.jpg" alt="El Colgado"></td>
+<td width="33%"><img src="criaturas/quebaja.jpg" alt="La Que Baja"></td>
+<td width="33%"><img src="criaturas/alcaide.jpg" alt="El Alcaide"></td>
+</tr>
+</table>
+
+## Así se juega
+
+<img src="diseno/partidas.jpg" alt="Tomas grabadas dentro del juego. Pulsa una para ver el vídeo.">
 
 <table>
 <tr>
@@ -47,7 +69,16 @@ Grabadas dentro del juego. Pulsa una para ver el vídeo entero.
 </tr>
 </table>
 
+- **Todo suena.** Cada criatura avisa antes de llegar. Correr también hace ruido.
+- **Os necesitáis.** Mandos a la vez, pasos separados y compañeros caídos que hay que ir a levantar.
+- **Cada nivel cambia las reglas.** Callar en la biblioteca, sentarse en el colegio, no soltar el billete en el metro.
+- **Se adapta a cuántos sois.** Los 33 niveles se pueden pasar en solitario o en grupo.
+
+Los controles y los consejos están en [Cómo se juega](docs/COMO_JUGAR.md).
+
 ## Los sitios
+
+<img src="diseno/sitios.jpg" alt="Seis capítulos, de los pasillos amarillos a la última puerta.">
 
 <table>
 <tr>
@@ -68,27 +99,38 @@ Grabadas dentro del juego. Pulsa una para ver el vídeo entero.
 </tr>
 </table>
 
-## Descargar e instalar
+La lista completa está en [Los 33 niveles](docs/NIVELES.md).
 
-1. Descarga [**Instalar_Escape_Friends_Forever.exe**](../../releases/latest/download/Instalar_Escape_Friends_Forever.exe) (1,7 GB).
-2. Ábrelo. Si Windows avisa de que ha protegido el equipo, pulsa «Más información» y «Ejecutar de todas formas». Sale porque el juego no está firmado.
-3. Elige quién eres y sigue los pasos. Deja un acceso en el escritorio.
+## Jugar con amigos
 
-¿Ya lo tenías? Instala la versión nueva encima. Todos tenéis que jugar con la misma versión.
+<img src="diseno/amigos.jpg" alt="De uno a seis, por internet y sin tocar el router.">
 
-**Hace falta** Windows 10 u 11 de 64 bits, una tarjeta gráfica dedicada y unos 3 GB libres. El juego ajusta los gráficos a tu ordenador la primera vez.
+1. **Instalad** todos el juego y Tailscale, que es gratis. El instalador os ayuda.
+2. **Quien crea la partida** comparte su ordenador en Tailscale, elige en Opciones cuántos sois y pulsa **Crear partida**.
+3. **Los demás** pulsan **Unirse a un amigo** y escriben su dirección, que empieza por 100.
 
-## Jugar con amigos, en corto
+Está explicado con calma en [Jugar online, paso a paso](docs/JUGAR_ONLINE.md).
 
-1. Todos instaláis el juego y [Tailscale](https://tailscale.com/download/windows), que es gratis. El instalador os ayuda.
-2. Quien crea la partida comparte su ordenador en Tailscale y dice su dirección, que empieza por 100.
-3. En el juego, quien crea pone cuántos sois en Opciones y pulsa **Crear partida**. Los demás pulsan **Unirse a un amigo** y escriben la dirección.
+## Descargar
 
-Los pasos con detalle están en [Jugar online](docs/JUGAR_ONLINE.md).
+<img src="diseno/descarga.jpg" alt="Un instalador para Windows que lo prepara todo.">
 
-## Versiones
+> La descarga de ahora es la 1.8, de uno a tres jugadores. La 1.9, hasta seis, sale en un rato.
 
-Todas están en [Versiones](../../releases), con lo que cambia en cada una.
+<p align="center"><a href="../../releases/latest/download/Instalar_Escape_Friends_Forever.exe"><img src="diseno/boton.png" width="620" alt="Descargar para Windows, 1,7 GB"></a></p>
+
+1. Abre `Instalar_Escape_Friends_Forever.exe`. Si Windows avisa de que ha protegido el equipo, pulsa «Más información» y «Ejecutar de todas formas». Sale porque el juego no está firmado.
+2. Elige quién eres y sigue los pasos.
+3. Abre el juego desde el acceso del escritorio.
+
+| Necesitas | |
+|---|---|
+| Sistema | Windows 10 u 11 de 64 bits |
+| Gráfica | Una tarjeta dedicada. El juego ajusta la calidad a tu ordenador |
+| Espacio | Unos 3 GB |
+| Online | Tailscale, gratuito, en todos los ordenadores |
+
+¿Ya lo tenías? Instala la versión nueva encima. Todos tenéis que jugar con la misma. Los cambios de cada una están en [Versiones](../../releases).
 
 ---
 
