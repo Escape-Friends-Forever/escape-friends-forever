@@ -1,6 +1,6 @@
 # Logros
 
-Son 55 y llegan con la versión 2.0. 6 son secretos, así que aquí no salen.
+Son 55 y se ven en el menú, en **Logros**. 6 son secretos, así que aquí no salen.
 
 
 ## La historia
@@ -15,7 +15,7 @@ Son 55 y llegan con la versión 2.0. 6 son secretos, así que aquí no salen.
 
 <table>
 <tr><td><img src="../logros/N01.png" width="72" alt=""></td><td width="42%"><b>Plaza reservada</b><br>Sal del aparcamiento sin que la Bestia atrape a nadie.</td><td><img src="../logros/N02.png" width="72" alt=""></td><td width="42%"><b>Sangre fría</b><br>Sal de las calderas sin correr ni una vez.</td></tr>
-<tr><td><img src="../logros/N03.png" width="72" alt=""></td><td width="42%"><b>Empleado del mes</b><br>Sal de las oficinas sin que el Encargado atrape a nadie.</td><td><img src="../logros/N04.png" width="72" alt=""></td><td width="42%"><b>No molestar</b><br>Sal del hotel sin responder a la Camarera.</td></tr>
+<tr><td><img src="../logros/N03.png" width="72" alt=""></td><td width="42%"><b>Empleado del mes</b><br>Sal de las oficinas sin que el Encargado atrape a nadie.</td><td><img src="../logros/N04.png" width="72" alt=""></td><td width="42%"><b>No molestar</b><br>Llama tres veces. Sal del hotel sin decir una palabra.</td></tr>
 <tr><td><img src="../logros/N05.png" width="72" alt=""></td><td width="42%"><b>Día de piscina</b><br>Cruza las piscinas quietas. Aquí no hay nadie. Casi seguro.</td><td><img src="../logros/N06.png" width="72" alt=""></td><td width="42%"><b>No respires</b><br>Sal del apagón sin correr ni decir una palabra.</td></tr>
 <tr><td><img src="../logros/N07.png" width="72" alt=""></td><td width="42%"><b>Solo venía a por leche</b><br>Termina la compra en el supermercado de las 3:00.</td><td><img src="../logros/N08.png" width="72" alt=""></td><td width="42%"><b>Matrícula de honor</b><br>Termina las clases sin que la Tutora castigue a nadie.</td></tr>
 <tr><td><img src="../logros/N09.png" width="72" alt=""></td><td width="42%"><b>Cambio de habitación</b><br>Escóndete en tres sitios distintos del hospital y sal con vida.</td><td><img src="../logros/N10.png" width="72" alt=""></td><td width="42%"><b>Billete, por favor</b><br>Coge el último metro de la línea sin nombre.</td></tr>
@@ -24,8 +24,8 @@ Son 55 y llegan con la versión 2.0. 6 son secretos, así que aquí no salen.
 <tr><td><img src="../logros/N15.png" width="72" alt=""></td><td width="42%"><b>Prohibido pisar el césped</b><br>Sal del invernadero sin que el Jardinero atrape a nadie.</td><td><img src="../logros/N16.png" width="72" alt=""></td><td width="42%"><b>Y que cumplas muchos más</b><br>Sobrevive a la fiesta del Animador.</td></tr>
 <tr><td><img src="../logros/N17.png" width="72" alt=""></td><td width="42%"><b>El impostor eras tú</b><br>Sal del archivo con tus amigos. Los de verdad.</td><td><img src="../logros/N18.png" width="72" alt=""></td><td width="42%"><b>Consérvese en frío</b><br>Sal de la cámara frigorífica.</td></tr>
 <tr><td><img src="../logros/N19.png" width="72" alt=""></td><td width="42%"><b>Sin hacer olas</b><br>Cruza el depósito inundado sin correr.</td><td><img src="../logros/N20.png" width="72" alt=""></td><td width="42%"><b>Silencio, por favor</b><br>Sal de la biblioteca sin correr ni hablar.</td></tr>
-<tr><td><img src="../logros/N21.png" width="72" alt=""></td><td width="42%"><b>Piernas, ¿para qué os quiero?</b><br>Que el Largo no te toque ni un pelo.</td><td><img src="../logros/N22.png" width="72" alt=""></td><td width="42%"><b>Estamos en directo</b><br>Haz todo lo que diga el cartel de Plató 9.</td></tr>
-<tr><td><img src="../logros/N23.png" width="72" alt=""></td><td width="42%"><b>Siete años de mala suerte</b><br>Sal de la galería sin que tu reflejo salga contigo.</td><td><img src="../logros/N24.png" width="72" alt=""></td><td width="42%"><b>Falta uno</b><br>Pasa el recuento del Alcaide sin que atrape a nadie.</td></tr>
+<tr><td><img src="../logros/N21.png" width="72" alt=""></td><td width="42%"><b>Piernas, ¿para qué os quiero?</b><br>Que el Largo no te toque ni un pelo.</td><td><img src="../logros/N22.png" width="72" alt=""></td><td width="42%"><b>Estamos en directo</b><br>Sal de Plató 9 sin que el Presentador te atrape.</td></tr>
+<tr><td><img src="../logros/N23.png" width="72" alt=""></td><td width="42%"><b>Siete años de mala suerte</b><br>Sal de la galería sin que tu reflejo te atrape.</td><td><img src="../logros/N24.png" width="72" alt=""></td><td width="42%"><b>Falta uno</b><br>Pasa el recuento del Alcaide sin que atrape a nadie.</td></tr>
 <tr><td><img src="../logros/N25.png" width="72" alt=""></td><td width="42%"><b>Todos a bordo</b><br>Sal del barco antes de que se decida a volcar.</td><td><img src="../logros/N26.png" width="72" alt=""></td><td width="42%"><b>Lo que se siembra</b><br>Sal del campo bajo techo.</td></tr>
 <tr><td><img src="../logros/N27.png" width="72" alt=""></td><td width="42%"><b>No le des la espalda</b><br>Sal de la casa de la que siempre está esperando.</td><td><img src="../logros/N28.png" width="72" alt=""></td><td width="42%"><b>Alta tensión</b><br>Sal de la subestación.</td></tr>
 <tr><td><img src="../logros/N29.png" width="72" alt=""></td><td width="42%"><b>Peso máximo superado</b><br>Uno sube, otro baja. Sal de los ascensores.</td><td><img src="../logros/N30.png" width="72" alt=""></td><td width="42%"><b>La cacería</b><br>Sal de la catedral con las tres bestias detrás.</td></tr>

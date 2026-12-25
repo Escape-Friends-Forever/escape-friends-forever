@@ -106,15 +106,16 @@ La lista completa está en [Los 33 niveles](docs/NIVELES.md).
 
 <img src="diseno/logros.jpg" alt="Dibujos de los logros">
 
-Son 55, seis de ellos secretos, y llegan con la versión 2.0. Míralos en [Logros](docs/LOGROS.md).
+Son 55, y 6 son secretos. Míralos en [Logros](docs/LOGROS.md).
 
 ## Jugar con amigos
 
 <img src="diseno/amigos.jpg" alt="De uno a seis, por internet y sin tocar el router.">
 
-1. **Instalad** todos el juego y Tailscale, que es gratis. El instalador os ayuda.
-2. **Quien crea la partida** comparte su ordenador en Tailscale, elige en Opciones cuántos sois y pulsa **Crear partida**.
-3. **Los demás** pulsan **Unirse a un amigo** y escriben su dirección, que empieza por 100.
+1. **Quien crea la partida** elige en Opciones cuántos sois y pulsa **Crear partida**. Sale un código de seis letras.
+2. **Los demás** pulsan **Unirse a un amigo** y escriben ese código.
+
+No hay que instalar nada más, ni crear cuentas, ni tocar el router.
 
 Está explicado con calma en [Jugar online, paso a paso](docs/JUGAR_ONLINE.md).
 
@@ -125,15 +126,16 @@ Está explicado con calma en [Jugar online, paso a paso](docs/JUGAR_ONLINE.md).
 <p align="center"><a href="../../releases/latest/download/Instalar_Escape_Friends_Forever.exe"><img src="diseno/boton.png" width="620" alt="Descargar para Windows, 1,7 GB"></a></p>
 
 1. Abre `Instalar_Escape_Friends_Forever.exe`. Si Windows avisa de que ha protegido el equipo, pulsa «Más información» y «Ejecutar de todas formas». Sale porque el juego no está firmado.
-2. Elige quién eres y sigue los pasos.
-3. Abre el juego desde el acceso del escritorio.
+2. Escribe la contraseña en **Activar juego**. Te la da Mario.
+3. Elige quién eres y sigue los pasos.
+4. Abre el juego desde el acceso del escritorio.
 
 | Necesitas | |
 |---|---|
 | Sistema | Windows 10 u 11 de 64 bits |
 | Gráfica | Una tarjeta dedicada. El juego ajusta la calidad a tu ordenador |
 | Espacio | Unos 3 GB |
-| Online | Tailscale, gratuito, en todos los ordenadores |
+| Online | Conexión a internet. Nada más |
 
 ¿Ya lo tenías? Instala la versión nueva encima. Todos tenéis que jugar con la misma. Los cambios de cada una están en [Versiones](../../releases).
 
