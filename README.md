@@ -122,8 +122,6 @@ Está explicado con calma en [Jugar online, paso a paso](docs/JUGAR_ONLINE.md).
 
 <img src="diseno/descarga.jpg" alt="Un instalador para Windows que lo prepara todo.">
 
-> La descarga de ahora es la 1.8, de uno a tres jugadores. La 1.9, hasta seis, sale en un rato.
-
 <p align="center"><a href="../../releases/latest/download/Instalar_Escape_Friends_Forever.exe"><img src="diseno/boton.png" width="620" alt="Descargar para Windows, 1,7 GB"></a></p>
 
 1. Abre `Instalar_Escape_Friends_Forever.exe`. Si Windows avisa de que ha protegido el equipo, pulsa «Más información» y «Ejecutar de todas formas». Sale porque el juego no está firmado.
