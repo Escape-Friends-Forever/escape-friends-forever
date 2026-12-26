@@ -12,7 +12,11 @@ En preparación. Todavía no se puede descargar: falta terminar de probarla.
 - Tuberías, maderas y viento que suenan a lo lejos.
 - La terminal da a una pista de noche, y las casas de la urbanización tienen tejado de tejas.
 - Menos luz en las piscinas y en la galería.
-- Los espejos del nivel 23 reflejan mejor.
+- Trajes de protección nuevos para los tres, con capucha, máscara, linterna en el pecho y una acreditación con el nombre de cada uno.
+- Andar, correr y estar quieto con movimientos grabados de personas reales. Ir de lado o hacia atrás ya no se ve igual que ir de frente.
+- Las bestias corren con peso, encorvadas y con los brazos por delante.
+- Los espejos del nivel 23 reflejan limpio, sin puntos azules.
+- Muebles recolocados donde se atravesaban y pasamanos que ya no cruzan las puertas del barco.
 - Ya no se oye jadear al quedarse sin resistencia.
 
 ## 2.1
