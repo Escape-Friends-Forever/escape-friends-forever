@@ -2,6 +2,19 @@
 
 Qué ha cambiado en cada una, de la más nueva a la más antigua. Para jugar juntos, todos tenéis que llevar la misma. Solo se puede descargar la última.
 
+## Próxima versión
+
+En preparación. Todavía no se puede descargar: falta terminar de probarla.
+
+- Muebles nuevos en los 33 niveles, con bordes gastados, arañazos y suciedad.
+- Humedad, moho, grietas, óxido y charcos en paredes, techos y suelos.
+- Polvo en el aire y niebla baja.
+- Tuberías, maderas y viento que suenan a lo lejos.
+- La terminal da a una pista de noche, y las casas de la urbanización tienen tejado de tejas.
+- Menos luz en las piscinas y en la galería.
+- Los espejos del nivel 23 reflejan mejor.
+- Ya no se oye jadear al quedarse sin resistencia.
+
 ## 2.1
 
 26/12/2026 · 1,7 GB · [Descargar](../../../releases/tag/v2.1)

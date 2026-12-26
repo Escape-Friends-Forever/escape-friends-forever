@@ -92,6 +92,21 @@ Los controles y los consejos están en [Cómo se juega](docs/COMO_JUGAR.md).
 
 Los enemigos se esconden, dan rodeos y se les puede despistar. Hay menos luz en todos los niveles. La lista entera está en [Versiones](docs/VERSIONES.md).
 
+## Lo que viene
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="fotos/nuevo_calderas.jpg" alt="Sala de calderas en rojo, con dos bombas de agua"></td>
+<td width="50%" valign="top"><img src="fotos/nuevo_terminal.jpg" alt="Ventanales de la terminal con la pista de noche"></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="fotos/nuevo_supermercado.jpg" alt="Supermercado con muebles nuevos y manchas en la pared"></td>
+<td width="50%" valign="top"><img src="fotos/nuevo_urbanizacion.jpg" alt="Casas con tejado de tejas en una calle de noche"></td>
+</tr>
+</table>
+
+La próxima versión cambia el aspecto de los 33 niveles. Está en pruebas y aún no se puede descargar. Los cambios se apuntan en [Versiones](docs/VERSIONES.md).
+
 ## Los sitios
 
 <img src="diseno/sitios.jpg" alt="Seis capítulos, de los pasillos amarillos a la última puerta.">
