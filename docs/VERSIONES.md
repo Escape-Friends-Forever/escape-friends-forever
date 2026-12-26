@@ -1,6 +1,6 @@
 # Versiones
 
-Qué ha cambiado en cada una, de la más nueva a la más antigua. Para jugar juntos, todos tenéis que llevar la misma.
+Qué ha cambiado en cada una, de la más nueva a la más antigua. Para jugar juntos, todos tenéis que llevar la misma. Solo se puede descargar la última.
 
 ## 2.1
 
@@ -25,7 +25,7 @@ Qué ha cambiado en cada una, de la más nueva a la más antigua. Para jugar jun
 
 ## 2.0.1
 
-26/12/2026 · 1,7 GB · [Descargar](../../../releases/tag/v2.0.1)
+26/12/2026 · 1,7 GB
 
 - **Arreglado: no se podía entrar en una partida que llevaba más de una hora abierta.** La conexión con Epic caducaba y la partida desaparecía de la lista. Ahora se renueva sola.
 - Si la partida se pierde de la lista, vuelve con el mismo código.
@@ -35,7 +35,7 @@ Qué ha cambiado en cada una, de la más nueva a la más antigua. Para jugar jun
 
 ## 2.0
 
-25/12/2026 · 1,7 GB · [Descargar](../../../releases/tag/v2.0)
+25/12/2026 · 1,7 GB
 
 - Jugar con un código de seis letras, sin Tailscale ni tocar el router.
 - 55 logros con su dibujo y su aviso.
