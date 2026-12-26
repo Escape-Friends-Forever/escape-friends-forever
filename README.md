@@ -49,24 +49,24 @@ Para verlo en grande: [1080p](../../releases/download/trailer/Trailer_1080p.mp4)
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="muestras/hospital.mp4"><img src="muestras/hospital.gif" alt="Hospital, ala norte"></a><br><b>Hospital, ala norte</b><br>El Celador revisa los escondites. Cambiad de sitio.</td>
-<td width="33%" valign="top"><a href="muestras/cumpleanos.mp4"><img src="muestras/cumpleanos.gif" alt="Feliz cumpleaños"></a><br><b>Feliz cumpleaños</b><br>El Animador también quiere jugar.</td>
-<td width="33%" valign="top"><a href="muestras/hotel.mp4"><img src="muestras/hotel.gif" alt="El pasillo del hotel"></a><br><b>El pasillo del hotel</b><br>La Camarera llama tres veces. No le respondas.</td>
+<td width="33%" valign="top"><a href="muestras/hospital.mp4"><img src="muestras/hospital.gif" alt="Hospital, ala norte"></a><br><b>Horario de visitas</b><br>El Celador revisa los escondites. Cambiad de sitio.</td>
+<td width="33%" valign="top"><a href="muestras/cumpleanos.mp4"><img src="muestras/cumpleanos.gif" alt="Feliz cumpleaños"></a><br><b>Yo siempre cuento</b><br>El Animador también quiere jugar.</td>
+<td width="33%" valign="top"><a href="muestras/hotel.mp4"><img src="muestras/hotel.gif" alt="El pasillo del hotel"></a><br><b>No molesten</b><br>La Camarera llama tres veces. No le respondas.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="muestras/calderas.mp4"><img src="muestras/calderas.gif" alt="Sala de calderas"></a><br><b>Sala de calderas</b><br>Si oyes arrastrar la pala, ya está cerca.</td>
-<td width="33%" valign="top"><a href="muestras/escalera.mp4"><img src="muestras/escalera.gif" alt="La escalera que baja"></a><br><b>La escalera que baja</b><br>Hay un piso más cada vez que miras.</td>
-<td width="33%" valign="top"><a href="muestras/invernadero.mp4"><img src="muestras/invernadero.gif" alt="Invernadero"></a><br><b>Invernadero</b><br>El Jardinero siente la tierra, no las tablas.</td>
+<td width="33%" valign="top"><a href="muestras/calderas.mp4"><img src="muestras/calderas.gif" alt="Sala de calderas"></a><br><b>Fiebre de hierro</b><br>Si oyes arrastrar la pala, ya está cerca.</td>
+<td width="33%" valign="top"><a href="muestras/escalera.mp4"><img src="muestras/escalera.gif" alt="La escalera que baja"></a><br><b>Un piso más abajo</b><br>Hay un piso más cada vez que miras.</td>
+<td width="33%" valign="top"><a href="muestras/invernadero.mp4"><img src="muestras/invernadero.gif" alt="Invernadero"></a><br><b>Algo echa raíces</b><br>El Jardinero siente la tierra, no las tablas.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="muestras/biblioteca.mp4"><img src="muestras/biblioteca.gif" alt="Biblioteca del silencio"></a><br><b>Biblioteca del silencio</b><br>Cada ruido cuenta.</td>
-<td width="33%" valign="top"><a href="muestras/plato.mp4"><img src="muestras/plato.gif" alt="Plató 9"></a><br><b>Plató 9</b><br>Obedeced el cartel. Os está mirando el público.</td>
-<td width="33%" valign="top"><a href="muestras/terminal.mp4"><img src="muestras/terminal.gif" alt="Terminal de embarque"></a><br><b>Terminal de embarque</b><br>Si tu nombre sale en el panel, viene a por ti.</td>
+<td width="33%" valign="top"><a href="muestras/biblioteca.mp4"><img src="muestras/biblioteca.gif" alt="Biblioteca del silencio"></a><br><b>Shhh</b><br>Cada ruido cuenta.</td>
+<td width="33%" valign="top"><a href="muestras/plato.mp4"><img src="muestras/plato.gif" alt="Plató 9"></a><br><b>Aplausos en lata</b><br>Obedeced el cartel. Os está mirando el público.</td>
+<td width="33%" valign="top"><a href="muestras/terminal.mp4"><img src="muestras/terminal.gif" alt="Terminal de embarque"></a><br><b>Última llamada</b><br>Si tu nombre sale en el panel, viene a por ti.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="muestras/subestacion.mp4"><img src="muestras/subestacion.gif" alt="Subestación"></a><br><b>Subestación</b><br>Aquí la luz es el peligro.</td>
-<td width="33%" valign="top"><a href="muestras/colegio.mp4"><img src="muestras/colegio.gif" alt="El colegio"></a><br><b>El colegio</b><br>La Tutora no soporta que te muevas.</td>
-<td width="33%" valign="top"><a href="muestras/catedral.mp4"><img src="muestras/catedral.gif" alt="La catedral de hormigón"></a><br><b>La catedral de hormigón</b><br>Las tres bestias, juntas.</td>
+<td width="33%" valign="top"><a href="muestras/subestacion.mp4"><img src="muestras/subestacion.gif" alt="Subestación"></a><br><b>De bombilla en bombilla</b><br>Aquí la luz es el peligro.</td>
+<td width="33%" valign="top"><a href="muestras/colegio.mp4"><img src="muestras/colegio.gif" alt="El colegio"></a><br><b>Repetidores</b><br>La Tutora no soporta que te muevas.</td>
+<td width="33%" valign="top"><a href="muestras/catedral.mp4"><img src="muestras/catedral.gif" alt="La catedral de hormigón"></a><br><b>Devolvednos el nombre</b><br>Las tres bestias, juntas.</td>
 </tr>
 </table>
 
@@ -77,26 +77,41 @@ Para verlo en grande: [1080p](../../releases/download/trailer/Trailer_1080p.mp4)
 
 Los controles y los consejos están en [Cómo se juega](docs/COMO_JUGAR.md).
 
+## Lo nuevo de la 2.1
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="fotos/menu.jpg" alt="El menú, con los tres protagonistas en un pasillo a oscuras"><br><b>Otro menú.</b> El personaje se elige aquí y se ve antes de entrar.</td>
+<td width="50%" valign="top"><img src="fotos/ajustes.jpg" alt="Hoja de ajustes escrita a máquina"><br><b>Ajustes en papel.</b> La sensibilidad se puede escribir con decimales.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="fotos/nota.jpg" alt="Una nota leída dentro del juego"><br><b>74 notas que se leen en su hoja.</b> Cada una con su letra.</td>
+<td width="50%" valign="top"><img src="fotos/taquilla.jpg" alt="La vista desde dentro de una taquilla"><br><b>Desde la taquilla.</b> Se ve por las rendijas.</td>
+</tr>
+</table>
+
+Los enemigos se esconden, dan rodeos y se les puede despistar. Hay menos luz en todos los niveles. La lista entera está en [Versiones](docs/VERSIONES.md).
+
 ## Los sitios
 
 <img src="diseno/sitios.jpg" alt="Seis capítulos, de los pasillos amarillos a la última puerta.">
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="muestras/supermercado.mp4"><img src="fotos/supermercado.jpg" alt="Supermercado de las 3:00"></a><br><b>Supermercado de las 3:00</b></td>
-<td width="50%" valign="top"><a href="muestras/piscinas.mp4"><img src="fotos/piscinas.jpg" alt="Las piscinas quietas"></a><br><b>Las piscinas quietas</b></td>
+<td width="50%" valign="top"><a href="muestras/supermercado.mp4"><img src="fotos/supermercado.jpg" alt="Supermercado de las 3:00"></a><br><b>Abierto para nadie</b></td>
+<td width="50%" valign="top"><a href="muestras/piscinas.mp4"><img src="fotos/piscinas.jpg" alt="Las piscinas quietas"></a><br><b>Donde nadie se ahoga</b></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="muestras/metro.mp4"><img src="fotos/metro.jpg" alt="Metro, línea sin nombre"></a><br><b>Metro, línea sin nombre</b></td>
-<td width="50%" valign="top"><a href="muestras/maizal.mp4"><img src="fotos/maizal.jpg" alt="El campo bajo techo"></a><br><b>El campo bajo techo</b></td>
+<td width="50%" valign="top"><a href="muestras/metro.mp4"><img src="fotos/metro.jpg" alt="Metro, línea sin nombre"></a><br><b>Próxima parada: vuelva</b></td>
+<td width="50%" valign="top"><a href="muestras/maizal.mp4"><img src="fotos/maizal.jpg" alt="El campo bajo techo"></a><br><b>Maíz sin cielo</b></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="muestras/urbanizacion.mp4"><img src="fotos/urbanizacion.jpg" alt="La urbanización"></a><br><b>La urbanización</b></td>
-<td width="50%" valign="top"><a href="muestras/frigorifica.mp4"><img src="fotos/frigorifica.jpg" alt="Cámara frigorífica"></a><br><b>Cámara frigorífica</b></td>
+<td width="50%" valign="top"><a href="muestras/urbanizacion.mp4"><img src="fotos/urbanizacion.jpg" alt="La urbanización"></a><br><b>Vecinos que señalan</b></td>
+<td width="50%" valign="top"><a href="muestras/frigorifica.mp4"><img src="fotos/frigorifica.jpg" alt="Cámara frigorífica"></a><br><b>El gancho cuarenta y ocho</b></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="muestras/galeria.mp4"><img src="fotos/galeria.jpg" alt="Galería de espejos"></a><br><b>Galería de espejos</b></td>
-<td width="50%" valign="top"><a href="muestras/puerta.mp4"><img src="fotos/puerta.jpg" alt="La última puerta"></a><br><b>La última puerta</b></td>
+<td width="50%" valign="top"><a href="muestras/galeria.mp4"><img src="fotos/galeria.jpg" alt="Galería de espejos"></a><br><b>En el espejo sois cuatro</b></td>
+<td width="50%" valign="top"><a href="muestras/puerta.mp4"><img src="fotos/puerta.jpg" alt="La última puerta"></a><br><b>La puerta que os esperaba</b></td>
 </tr>
 </table>
 
@@ -112,7 +127,7 @@ Son 55, y 6 son secretos. Míralos en [Logros](docs/LOGROS.md).
 
 <img src="diseno/amigos.jpg" alt="De uno a seis, por internet y sin tocar el router.">
 
-1. **Quien crea la partida** elige en Opciones cuántos sois y pulsa **Crear partida**. Sale un código de seis letras.
+1. **Quien crea la partida** pulsa **Crear partida**, elige nivel y cuántos sois, y abre la puerta. Sale un código de seis letras.
 2. **Los demás** pulsan **Unirse a un amigo** y escriben ese código.
 
 No hay que instalar nada más, ni crear cuentas, ni tocar el router.
@@ -127,7 +142,7 @@ Está explicado con calma en [Jugar online, paso a paso](docs/JUGAR_ONLINE.md).
 
 1. Abre `Instalar_Escape_Friends_Forever.exe`. Si Windows avisa de que ha protegido el equipo, pulsa «Más información» y «Ejecutar de todas formas». Sale porque el juego no está firmado.
 2. Escribe la contraseña en **Activar juego**. Te la da Mario.
-3. Elige quién eres y sigue los pasos.
+3. Sigue los pasos. Quién eres se elige dentro del juego, en **Personaje**.
 4. Abre el juego desde el acceso del escritorio.
 
 | Necesitas | |

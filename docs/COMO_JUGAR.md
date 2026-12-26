@@ -16,6 +16,9 @@ El objetivo de cada nivel sale arriba y se queda en la esquina. Cumplidlo y lleg
 | Q | Mirar atrás |
 | 1, 2 y 3 | Elegir un objeto |
 | Botón izquierdo | Usar el objeto elegido |
+| G | Soltarlo |
+| Tabulador | Recordar hacia dónde hay que ir |
+| Botón derecho, escondido | Asomarse |
 | V, B, N y X | Hablar: documentación, por aquí, silencio y corred |
 | P | Pausa. En una partida con amigos el juego no se para |
 
@@ -35,7 +38,8 @@ Todos los niveles se pueden pasar con cualquier número de jugadores, de uno a s
 ## Opciones útiles
 
 - **Sonido:** siete volúmenes por separado y modo noche.
-- **Calidad de los gráficos:** bájala si va lento.
+- **Imagen:** calidad y brillo. Baja la calidad si va lento.
+- **Sensibilidad del ratón:** con la marca o escribiendo el número, con decimales.
 - **Destellos, balanceo de la cámara y sustos fuertes:** se pueden reducir o quitar.
 
 [Volver a la portada](../README.md)

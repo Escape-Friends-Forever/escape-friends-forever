@@ -2,6 +2,27 @@
 
 Qué ha cambiado en cada una, de la más nueva a la más antigua. Para jugar juntos, todos tenéis que llevar la misma.
 
+## 2.1
+
+26/12/2026 · 1,7 GB · [Descargar](../../../releases/tag/v2.1)
+
+- Los enemigos ya no van en línea recta a por ti. Se esconden, se asoman, dan un rodeo, desaparecen y vuelven por otro lado. Algunos cargan y se quedan aturdidos si chocan.
+- Hay menos luz en los 33 niveles, y cuando un tubo se apaga, se apaga de verdad.
+- La linterna alumbra lo justo y a veces falla un momento. Si te quedas sin pilas, no te quedas sin salida.
+- Pasos, golpes y luces que te hacen dudar de si estás solo.
+- Al morir, la cámara se gira hacia lo que te ha cogido.
+- Al mirar abajo ves tu cuerpo.
+- El inventario enseña el objeto, y el que eliges se ve en tu mano.
+- Las notas se leen en su hoja: cuadernos, partes, tickets y cartas, cada una con su letra. Son 74 y todas son nuevas.
+- Los pasos suenan según el suelo, y en el agua dejas rastro.
+- Menú nuevo: los tres en un pasillo que se va quedando sin luz, con iconos y un cuadro con la foto de cada nivel.
+- El personaje se elige dentro del juego y se ve antes de entrar.
+- Hoja de ajustes nueva, con la sensibilidad en decimales y el número escrito a mano.
+- Los niveles tienen nombre nuevo y objetivos más claros, y entre uno y otro se ve por dónde vais bajando.
+- Letreros y números en las paredes, muebles apoyados, puertas ajustadas y papel pintado que ya no se repite.
+- El nivel 31 ya se puede terminar.
+- Arreglado: si los servidores de Epic tardaban en contestar, el juego podía cerrarse de golpe al crear la partida o al entrar.
+
 ## 2.0.1
 
 26/12/2026 · 1,7 GB · [Descargar](../../../releases/tag/v2.0.1)
