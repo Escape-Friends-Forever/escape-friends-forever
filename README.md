@@ -137,7 +137,7 @@ Está explicado con calma en [Jugar online, paso a paso](docs/JUGAR_ONLINE.md).
 | Espacio | Unos 3 GB |
 | Online | Conexión a internet. Nada más |
 
-¿Ya lo tenías? Instala la versión nueva encima. Todos tenéis que jugar con la misma. Los cambios de cada una están en [Versiones](../../releases).
+¿Ya lo tenías? Instala la versión nueva encima. Todos tenéis que jugar con la misma. Los cambios de cada una están en [Versiones](docs/VERSIONES.md).
 
 ---
 
