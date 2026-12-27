@@ -16,6 +16,10 @@ En preparación. Todavía no se puede descargar: falta terminar de probarla.
 - Andar, correr y estar quieto con movimientos grabados de personas reales. Ir de lado o hacia atrás ya no se ve igual que ir de frente.
 - Las bestias corren con peso, encorvadas y con los brazos por delante.
 - Los espejos del nivel 23 reflejan limpio, sin puntos azules.
+- Arreglados seis niveles que se quedaban sin salida: 8, 14, 15, 17, 29 y 32.
+- Las puertas abiertas ya no estorban el paso.
+- Escondites y pilas que quedaban tapados en los niveles 3, 9, 11, 20, 25 y 30, a mano otra vez.
+- Las criaturas del rascacielos te siguen por la escalera.
 - Muebles recolocados donde se atravesaban y pasamanos que ya no cruzan las puertas del barco.
 - Ya no se oye jadear al quedarse sin resistencia.
 
