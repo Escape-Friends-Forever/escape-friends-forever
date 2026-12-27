@@ -20,6 +20,8 @@ En preparación. Todavía no se puede descargar: falta terminar de probarla.
 - Las puertas abiertas ya no estorban el paso.
 - Escondites y pilas que quedaban tapados en los niveles 3, 9, 11, 20, 25 y 30, a mano otra vez.
 - Las criaturas del rascacielos te siguen por la escalera.
+- Un compañero caído ya no cierra el pasillo.
+- Las criaturas ya no se taponan entre ellas en las escaleras.
 - Muebles recolocados donde se atravesaban y pasamanos que ya no cruzan las puertas del barco.
 - Ya no se oye jadear al quedarse sin resistencia.
 
