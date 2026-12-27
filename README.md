@@ -27,19 +27,19 @@ Para verlo en grande: [1080p](../../releases/download/trailer/Trailer_1080p.mp4)
 
 <table>
 <tr>
-<td width="33%"><img src="criaturas/animador.jpg" alt="El Animador"></td>
-<td width="33%"><img src="criaturas/celador.jpg" alt="El Celador"></td>
-<td width="33%"><img src="criaturas/largo.jpg" alt="El Largo"></td>
+<td width="33%"><img align="top" src="criaturas/animador.jpg" alt="El Animador"></td>
+<td width="33%"><img align="top" src="criaturas/celador.jpg" alt="El Celador"></td>
+<td width="33%"><img align="top" src="criaturas/largo.jpg" alt="El Largo"></td>
 </tr>
 <tr>
-<td width="33%"><img src="criaturas/camarera.jpg" alt="La Camarera"></td>
-<td width="33%"><img src="criaturas/azafata.jpg" alt="La Azafata"></td>
-<td width="33%"><img src="criaturas/escucha.jpg" alt="El Que Escucha"></td>
+<td width="33%"><img align="top" src="criaturas/camarera.jpg" alt="La Camarera"></td>
+<td width="33%"><img align="top" src="criaturas/azafata.jpg" alt="La Azafata"></td>
+<td width="33%"><img align="top" src="criaturas/escucha.jpg" alt="El Que Escucha"></td>
 </tr>
 <tr>
-<td width="33%"><img src="criaturas/colgado.jpg" alt="El Colgado"></td>
-<td width="33%"><img src="criaturas/quebaja.jpg" alt="La Que Baja"></td>
-<td width="33%"><img src="criaturas/alcaide.jpg" alt="El Alcaide"></td>
+<td width="33%"><img align="top" src="criaturas/colgado.jpg" alt="El Colgado"></td>
+<td width="33%"><img align="top" src="criaturas/quebaja.jpg" alt="La Que Baja"></td>
+<td width="33%"><img align="top" src="criaturas/alcaide.jpg" alt="El Alcaide"></td>
 </tr>
 </table>
 
