@@ -2,9 +2,9 @@
 
 Qué ha cambiado en cada una, de la más nueva a la más antigua. Para jugar juntos, todos tenéis que llevar la misma. Solo se puede descargar la última.
 
-## Próxima versión
+## 2.2
 
-En preparación. Todavía no se puede descargar: falta terminar de probarla.
+27/12/2026 · 2,1 GB · [Descargar](../../../releases/tag/v2.2)
 
 - Muebles nuevos en los 33 niveles, con bordes gastados, arañazos y suciedad.
 - Humedad, moho, grietas, óxido y charcos en paredes, techos y suelos.
@@ -24,11 +24,13 @@ En preparación. Todavía no se puede descargar: falta terminar de probarla.
 - Las criaturas ya no se taponan entre ellas en las escaleras.
 - Muebles recolocados donde se atravesaban y pasamanos que ya no cruzan las puertas del barco.
 - Ya no se oye jadear al quedarse sin resistencia.
+- Una 2.1 y una 2.2 ya no pueden mezclarse en la misma partida.
 
 ## 2.1
 
-26/12/2026 · 1,7 GB · [Descargar](../../../releases/tag/v2.1)
+26/12/2026 · 1,7 GB
 
+- Fallo conocido: los niveles 14 y 32 no se pueden terminar. Está arreglado en la 2.2.
 - Los enemigos ya no van en línea recta a por ti. Se esconden, se asoman, dan un rodeo, desaparecen y vuelven por otro lado. Algunos cargan y se quedan aturdidos si chocan.
 - Hay menos luz en los 33 niveles, y cuando un tubo se apaga, se apaga de verdad.
 - La linterna alumbra lo justo y a veces falla un momento. Si te quedas sin pilas, no te quedas sin salida.

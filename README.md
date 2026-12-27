@@ -77,22 +77,7 @@ Para verlo en grande: [1080p](../../releases/download/trailer/Trailer_1080p.mp4)
 
 Los controles y los consejos están en [Cómo se juega](docs/COMO_JUGAR.md).
 
-## Lo nuevo de la 2.1
-
-<table>
-<tr>
-<td width="50%" valign="top"><img src="fotos/menu.jpg" alt="El menú, con los tres protagonistas en un pasillo a oscuras"><br><b>Otro menú.</b> El personaje se elige aquí y se ve antes de entrar.</td>
-<td width="50%" valign="top"><img src="fotos/ajustes.jpg" alt="Hoja de ajustes escrita a máquina"><br><b>Ajustes en papel.</b> La sensibilidad se puede escribir con decimales.</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="fotos/nota.jpg" alt="Una nota leída dentro del juego"><br><b>74 notas que se leen en su hoja.</b> Cada una con su letra.</td>
-<td width="50%" valign="top"><img src="fotos/taquilla.jpg" alt="La vista desde dentro de una taquilla"><br><b>Desde la taquilla.</b> Se ve por las rendijas.</td>
-</tr>
-</table>
-
-Los enemigos se esconden, dan rodeos y se les puede despistar. Hay menos luz en todos los niveles. La lista entera está en [Versiones](docs/VERSIONES.md).
-
-## Lo que viene
+## Lo nuevo de la 2.2
 
 <table>
 <tr>
@@ -105,7 +90,22 @@ Los enemigos se esconden, dan rodeos y se les puede despistar. Hay menos luz en 
 </tr>
 </table>
 
-La próxima versión cambia el aspecto de los 33 niveles. Está en pruebas y aún no se puede descargar. Los cambios se apuntan en [Versiones](docs/VERSIONES.md).
+Los 33 niveles tienen muebles nuevos, humedad, polvo y niebla baja. Los tres lleváis traje de protección y las bestias corren con peso. Seis niveles que se quedaban sin salida ya se pueden terminar. La lista entera está en [Versiones](docs/VERSIONES.md).
+
+### El menú y las notas
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="fotos/menu.jpg" alt="El menú, con los tres protagonistas en un pasillo a oscuras"><br><b>Otro menú.</b> El personaje se elige aquí y se ve antes de entrar.</td>
+<td width="50%" valign="top"><img src="fotos/ajustes.jpg" alt="Hoja de ajustes escrita a máquina"><br><b>Ajustes en papel.</b> La sensibilidad se puede escribir con decimales.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="fotos/nota.jpg" alt="Una nota leída dentro del juego"><br><b>74 notas que se leen en su hoja.</b> Cada una con su letra.</td>
+<td width="50%" valign="top"><img src="fotos/taquilla.jpg" alt="La vista desde dentro de una taquilla"><br><b>Desde la taquilla.</b> Se ve por las rendijas.</td>
+</tr>
+</table>
+
+Los enemigos se esconden, dan rodeos y se les puede despistar. Hay menos luz en todos los niveles.
 
 ## Los sitios
 
@@ -153,7 +153,7 @@ Está explicado con calma en [Jugar online, paso a paso](docs/JUGAR_ONLINE.md).
 
 <img src="diseno/descarga.jpg" alt="Un instalador para Windows que lo prepara todo.">
 
-<p align="center"><a href="../../releases/latest/download/Instalar_Escape_Friends_Forever.exe"><img src="diseno/boton.png" width="620" alt="Descargar para Windows, 1,7 GB"></a></p>
+<p align="center"><a href="../../releases/latest/download/Instalar_Escape_Friends_Forever.exe"><img src="diseno/boton.png" width="620" alt="Descargar para Windows, 2,1 GB"></a></p>
 
 1. Abre `Instalar_Escape_Friends_Forever.exe`. Si Windows avisa de que ha protegido el equipo, pulsa «Más información» y «Ejecutar de todas formas». Sale porque el juego no está firmado.
 2. Escribe la contraseña en **Activar juego**. Te la da Mario.
