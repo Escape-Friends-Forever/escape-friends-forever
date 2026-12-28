@@ -7,6 +7,7 @@ Qué ha cambiado en cada una, de la más nueva a la más antigua. Para jugar jun
 Lo que ya está hecho y todavía no se puede descargar:
 
 - Tus pisadas y las de tus compañeros suenan mucho más bajas. Las de las criaturas siguen igual, para que se las oiga venir.
+- Arreglada una raya blanca muy fina que a veces cruzaba la pantalla de arriba abajo durante un instante. Era una mota de polvo mal dibujada.
 
 ## 2.2
 
