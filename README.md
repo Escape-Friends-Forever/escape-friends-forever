@@ -86,7 +86,7 @@ Al pulsar se descarga entero en 720p (1,5 GB). En 1080p a 60 FPS va en cuatro pa
 
 Los controles y los consejos están en [Cómo se juega](docs/COMO_JUGAR.md).
 
-## Lo que trae la 2.3
+## Lo nuevo de la 2.3
 
 <table>
 <tr>
@@ -95,9 +95,9 @@ Los controles y los consejos están en [Cómo se juega](docs/COMO_JUGAR.md).
 </tr>
 </table>
 
-Cada criatura mata a su manera, el sonido es nuevo entero y los 33 niveles están repasados sitio por sitio. Está hecha y en pruebas: en cuanto las pase, se descarga aquí. La lista entera está en [Versiones](docs/VERSIONES.md).
+Cada criatura mata a su manera, el sonido es nuevo entero y los 33 niveles están repasados sitio por sitio. La lista entera está en [Versiones](docs/VERSIONES.md).
 
-## Lo nuevo de la 2.2
+## Lo que trajo la 2.2
 
 <table>
 <tr>
@@ -156,7 +156,7 @@ La lista completa está en [Los 33 niveles](docs/NIVELES.md).
 
 <img src="diseno/logros.jpg" alt="Dibujos de los logros">
 
-Son 55, y 6 son secretos. Míralos en [Logros](docs/LOGROS.md).
+Son 57, y 6 son secretos. Míralos en [Logros](docs/LOGROS.md).
 
 ## Jugar con amigos
 

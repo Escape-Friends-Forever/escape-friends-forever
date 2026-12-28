@@ -6,8 +6,20 @@ Qué ha cambiado en cada una, de la más nueva a la más antigua. Para jugar jun
 
 Lo que ya está hecho y todavía no se puede descargar:
 
+- El juego en diez idiomas, con su bandera en el menú: español, inglés, chino, ruso, portugués de Brasil, alemán, francés, japonés, coreano y polaco. Las voces siguen en español, con subtítulos. En una misma partida cada uno puede jugar en el suyo.
+- Opciones para gráficas NVIDIA: Reflex, que hace que el juego responda antes al ratón, y encender o apagar el trazado de rayos.
+
+## 2.3
+
+29/12/2026 · 2,1 GB · [Descargar](../../../releases/tag/v2.3)
+
+Todos tenéis que instalarla: con versiones distintas no se puede entrar.
+
 - Criatura nueva en el nivel 0: El Vacío, un agujero negro lleno de ojos que flota por los pasillos. Solo se oye el aire que absorbe. Si te pegas a él, te traga.
 - Criatura nueva en el nivel 9: El Cambiaformas, en lugar del Celador. Se os acerca con la cara de uno de vosotros y os habla con vuestras voces. Cuando corre hacia ti se convierte en lo que es.
+- Dos logros nuevos: «Agujero oscuro», para quien se acerque a El Vacío y escape, y «Documentación porfavor!!!!!!», para quien se la pida a El Cambiaformas. Ya son 57.
+- Arreglado: los logros ya saltan. En las versiones anteriores solo saltaba el primero.
+- Las voces llevan mucho menos eco y se entienden mejor. El resto de sonidos sigue sonando según la sala.
 - Al caer ya no se ve el traje por dentro.
 - Nivel 0: las tres piezas de la escalera son grandes y naranjas, están sobre cajones y caballetes de obra, y llevan una luz que late y se ve desde otros pasillos.
 - Tus pisadas y las de tus compañeros suenan mucho más bajas. Las de las criaturas siguen igual, para que se las oiga venir.
@@ -29,7 +41,7 @@ Lo que ya está hecho y todavía no se puede descargar:
 
 ## 2.2
 
-27/12/2026 · 2,1 GB · [Descargar](../../../releases/tag/v2.2)
+27/12/2026 · 2,1 GB · ya no se descarga
 
 - Muebles nuevos en los 33 niveles, con bordes gastados, arañazos y suciedad.
 - Humedad, moho, grietas, óxido y charcos en paredes, techos y suelos.

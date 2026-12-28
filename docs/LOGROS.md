@@ -1,6 +1,6 @@
 # Logros
 
-Son 55 y se ven en el menú, en **Logros**. 6 son secretos, así que aquí no salen.
+Son 57 y se ven en el menú, en **Logros**. 6 son secretos, así que aquí no salen.
 
 
 ## La historia
@@ -14,11 +14,12 @@ Son 55 y se ven en el menú, en **Logros**. 6 son secretos, así que aquí no sa
 ## Los niveles y sus criaturas
 
 <table>
-<tr><td><img src="../logros/N01.png" width="72" alt=""></td><td width="42%"><b>Plaza reservada</b><br>Sal del aparcamiento sin que la Bestia atrape a nadie.</td><td><img src="../logros/N02.png" width="72" alt=""></td><td width="42%"><b>Sangre fría</b><br>Sal de las calderas sin correr ni una vez.</td></tr>
-<tr><td><img src="../logros/N03.png" width="72" alt=""></td><td width="42%"><b>Empleado del mes</b><br>Sal de las oficinas sin que el Encargado atrape a nadie.</td><td><img src="../logros/N04.png" width="72" alt=""></td><td width="42%"><b>No molestar</b><br>Llama tres veces. Sal del hotel sin decir una palabra.</td></tr>
-<tr><td><img src="../logros/N05.png" width="72" alt=""></td><td width="42%"><b>Día de piscina</b><br>Cruza las piscinas quietas. Aquí no hay nadie. Casi seguro.</td><td><img src="../logros/N06.png" width="72" alt=""></td><td width="42%"><b>No respires</b><br>Sal del apagón sin correr ni decir una palabra.</td></tr>
-<tr><td><img src="../logros/N07.png" width="72" alt=""></td><td width="42%"><b>Solo venía a por leche</b><br>Termina la compra en el supermercado de las 3:00.</td><td><img src="../logros/N08.png" width="72" alt=""></td><td width="42%"><b>Matrícula de honor</b><br>Termina las clases sin que la Tutora castigue a nadie.</td></tr>
-<tr><td><img src="../logros/N09.png" width="72" alt=""></td><td width="42%"><b>Cambio de habitación</b><br>Escóndete en tres sitios distintos del hospital y sal con vida.</td><td><img src="../logros/N10.png" width="72" alt=""></td><td width="42%"><b>Billete, por favor</b><br>Coge el último metro de la línea sin nombre.</td></tr>
+<tr><td><img src="../logros/VACIO.png" width="72" alt=""></td><td width="42%"><b>Agujero oscuro</b><br>Acércate a El Vacío hasta casi tocarlo y escapa de él.</td><td><img src="../logros/N01.png" width="72" alt=""></td><td width="42%"><b>Plaza reservada</b><br>Sal del aparcamiento sin que la Bestia atrape a nadie.</td></tr>
+<tr><td><img src="../logros/N02.png" width="72" alt=""></td><td width="42%"><b>Sangre fría</b><br>Sal de las calderas sin correr ni una vez.</td><td><img src="../logros/N03.png" width="72" alt=""></td><td width="42%"><b>Empleado del mes</b><br>Sal de las oficinas sin que el Encargado atrape a nadie.</td></tr>
+<tr><td><img src="../logros/N04.png" width="72" alt=""></td><td width="42%"><b>No molestar</b><br>Llama tres veces. Sal del hotel sin decir una palabra.</td><td><img src="../logros/N05.png" width="72" alt=""></td><td width="42%"><b>Día de piscina</b><br>Cruza las piscinas quietas. Aquí no hay nadie. Casi seguro.</td></tr>
+<tr><td><img src="../logros/N06.png" width="72" alt=""></td><td width="42%"><b>No respires</b><br>Sal del apagón sin correr ni decir una palabra.</td><td><img src="../logros/N07.png" width="72" alt=""></td><td width="42%"><b>Solo venía a por leche</b><br>Termina la compra en el supermercado de las 3:00.</td></tr>
+<tr><td><img src="../logros/N08.png" width="72" alt=""></td><td width="42%"><b>Matrícula de honor</b><br>Termina las clases sin que la Tutora castigue a nadie.</td><td><img src="../logros/N09.png" width="72" alt=""></td><td width="42%"><b>Cambio de habitación</b><br>Escóndete de El Cambiaformas en tres sitios distintos y sal con vida.</td></tr>
+<tr><td><img src="../logros/PAPELES.png" width="72" alt=""></td><td width="42%"><b>Documentación porfavor!!!!!!</b><br>Pídesela a quien se hace pasar por tu amigo.</td><td><img src="../logros/N10.png" width="72" alt=""></td><td width="42%"><b>Billete, por favor</b><br>Coge el último metro de la línea sin nombre.</td></tr>
 <tr><td><img src="../logros/N11.png" width="72" alt=""></td><td width="42%"><b>Buenos vecinos</b><br>Sal de la urbanización sin que atrapen a nadie.</td><td><img src="../logros/N12.png" width="72" alt=""></td><td width="42%"><b>Hasta los créditos</b><br>Aguanta la película entera.</td></tr>
 <tr><td><img src="../logros/N13.png" width="72" alt=""></td><td width="42%"><b>Última llamada</b><br>Embarcad sin que la Azafata se lleve a nadie.</td><td><img src="../logros/N14.png" width="72" alt=""></td><td width="42%"><b>Un piso más</b><br>Deja de contar escalones y llega abajo.</td></tr>
 <tr><td><img src="../logros/N15.png" width="72" alt=""></td><td width="42%"><b>Prohibido pisar el césped</b><br>Sal del invernadero sin que el Jardinero atrape a nadie.</td><td><img src="../logros/N16.png" width="72" alt=""></td><td width="42%"><b>Y que cumplas muchos más</b><br>Sobrevive a la fiesta del Animador.</td></tr>
