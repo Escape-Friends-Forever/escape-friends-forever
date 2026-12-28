@@ -17,6 +17,11 @@ Lo que ya está hecho y todavía no se puede descargar:
 - Nivel 11: tejados cerrados, buzones delante de cada casa y el cielo sin manchas ni grietas.
 - Enchufes e interruptores a su altura, y fuera los pilares que no sujetaban nada.
 - Nivel 27: quien os espera en la casa ya no puede quedarse plantada en una puerta y dejaros encerrados. Si lleva un rato pegada a vosotros, vuelve a su sitio en cuanto dejáis de mirarla.
+- Sonido nuevo entero. Cada nivel tiene su propio ambiente, con cosas que pasan lejos y ratos de silencio entre medias.
+- Cada sala suena según lo grande que es: un portazo en el garaje tarda en apagarse y dentro de un armario casi no hay eco.
+- Si el ambiente se va callando, es que tienes una criatura cerca y todavía no te persigue.
+- Pisadas distintas en cada suelo, puertas, golpes y cristales con más cuerpo, y gritos de criatura más graves.
+- Rodapiés, molduras y tuberías que cierran bien en todas las esquinas.
 
 ## 2.2
 
