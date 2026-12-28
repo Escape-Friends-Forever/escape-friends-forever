@@ -2,6 +2,12 @@
 
 Qué ha cambiado en cada una, de la más nueva a la más antigua. Para jugar juntos, todos tenéis que llevar la misma. Solo se puede descargar la última.
 
+## Próxima versión
+
+Lo que ya está hecho y todavía no se puede descargar:
+
+- Tus pisadas y las de tus compañeros suenan mucho más bajas. Las de las criaturas siguen igual, para que se las oiga venir.
+
 ## 2.2
 
 27/12/2026 · 2,1 GB · [Descargar](../../../releases/tag/v2.2)
