@@ -8,6 +8,8 @@ Lo que ya está hecho y todavía no se puede descargar:
 
 - Tus pisadas y las de tus compañeros suenan mucho más bajas. Las de las criaturas siguen igual, para que se las oiga venir.
 - Arreglada una raya blanca muy fina que a veces cruzaba la pantalla de arriba abajo durante un instante. Era una mota de polvo mal dibujada.
+- Cada criatura mata a su manera, con su propia animación entre ella y tú, su cámara y sus sonidos. Ninguna se repite, y las bestias de Mario, Iker y Pablo tienen cada una la suya. También el tren y el frío.
+- La criatura del aljibe ya nada tumbada y de frente. Antes iba de pie y de espaldas.
 - Repaso de los 33 niveles, sitio por sitio: ya no hay objetos flotando, y lo que cuelga de una puerta o de un mueble se mueve con él.
 - Las rejas y las puertas con cristal dejan ver un lugar oscuro al otro lado. Antes se veía la misma pared.
 - Nivel 30: la vidriera de la catedral es un rosetón de cristales de colores.
