@@ -8,6 +8,12 @@ Lo que ya está hecho y todavía no se puede descargar:
 
 - Tus pisadas y las de tus compañeros suenan mucho más bajas. Las de las criaturas siguen igual, para que se las oiga venir.
 - Arreglada una raya blanca muy fina que a veces cruzaba la pantalla de arriba abajo durante un instante. Era una mota de polvo mal dibujada.
+- Repaso de los 33 niveles, sitio por sitio: ya no hay objetos flotando, y lo que cuelga de una puerta o de un mueble se mueve con él.
+- Las rejas y las puertas con cristal dejan ver un lugar oscuro al otro lado. Antes se veía la misma pared.
+- Nivel 30: la vidriera de la catedral es un rosetón de cristales de colores.
+- La filmoteca guarda películas, la farmacia medicinas, el almacén palets de cajas y los percheros ropa de verdad.
+- Nivel 11: tejados cerrados, buzones delante de cada casa y el cielo sin manchas ni grietas.
+- Enchufes e interruptores a su altura, y fuera los pilares que no sujetaban nada.
 - Nivel 27: quien os espera en la casa ya no puede quedarse plantada en una puerta y dejaros encerrados. Si lleva un rato pegada a vosotros, vuelve a su sitio en cuanto dejáis de mirarla.
 
 ## 2.2

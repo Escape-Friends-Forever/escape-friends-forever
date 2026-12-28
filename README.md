@@ -2,6 +2,7 @@
 
 <p align="center">
 <a href="#tráiler">Tráiler</a> &nbsp;·&nbsp;
+<a href="#partida-completa">Partida completa</a> &nbsp;·&nbsp;
 <a href="#criaturas">Criaturas</a> &nbsp;·&nbsp;
 <a href="#así-se-juega">Vídeos</a> &nbsp;·&nbsp;
 <a href="#los-sitios">Fotos</a> &nbsp;·&nbsp;
@@ -20,6 +21,14 @@ Despertáis en un pasillo amarillo que zumba, con un traje, un casco y una linte
 <a href="trailer/trailer.mp4"><img src="trailer/miniatura.jpg" alt="Ver el tráiler, 4 minutos y 36 segundos"></a>
 
 Para verlo en grande: [1080p](../../releases/download/trailer/Trailer_1080p.mp4) o [2K](../../releases/download/trailer/Trailer_2K.mp4) (1 GB).
+
+## Partida completa
+
+<a href="../../releases/download/gameplay/Partida_completa_720p.mp4"><img src="trailer/partida.jpg" alt="Ver la partida completa, 1 hora y 44 minutos"></a>
+
+El juego entero, del nivel 0 al 32. Cuenta cómo se pasa cada nivel y el final, así que mejor verlo después de jugar.
+
+Al pulsar se descarga entero en 720p (1,5 GB). En 1080p a 60 FPS va en cuatro partes: [niveles 0 a 7](../../releases/download/gameplay/Partida_1080p_parte1_niveles_00_a_07.mp4), [8 a 15](../../releases/download/gameplay/Partida_1080p_parte2_niveles_08_a_15.mp4), [16 a 23](../../releases/download/gameplay/Partida_1080p_parte3_niveles_16_a_23.mp4) y [24 a 32](../../releases/download/gameplay/Partida_1080p_parte4_niveles_24_a_32.mp4).
 
 ## Criaturas
 
