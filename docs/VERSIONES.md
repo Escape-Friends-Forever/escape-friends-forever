@@ -9,6 +9,7 @@ Lo que ya está hecho y todavía no se puede descargar:
 - Criatura nueva en el nivel 0: El Vacío, un agujero negro lleno de ojos que flota por los pasillos. Solo se oye el aire que absorbe. Si te pegas a él, te traga.
 - Criatura nueva en el nivel 9: El Cambiaformas, en lugar del Celador. Se os acerca con la cara de uno de vosotros y os habla con vuestras voces. Cuando corre hacia ti se convierte en lo que es.
 - Al caer ya no se ve el traje por dentro.
+- Nivel 0: las tres piezas de la escalera son grandes y naranjas, están sobre cajones y caballetes de obra, y llevan una luz que late y se ve desde otros pasillos.
 - Tus pisadas y las de tus compañeros suenan mucho más bajas. Las de las criaturas siguen igual, para que se las oiga venir.
 - Arreglada una raya blanca muy fina que a veces cruzaba la pantalla de arriba abajo durante un instante. Era una mota de polvo mal dibujada.
 - Cada criatura mata a su manera, con su propia animación entre ella y tú, su cámara y sus sonidos. Ninguna se repite, y las bestias de Mario, Iker y Pablo tienen cada una la suya. También el tren y el frío.
