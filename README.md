@@ -12,9 +12,9 @@
 <a href="#descargar"><b>Descargar</b></a>
 </p>
 
-Despertáis en un pasillo amarillo que zumba, con un traje, un casco y una linterna. Solo hay una dirección: abajo. Un aparcamiento hundido, un hotel que no acaba, un hospital donde alguien revisa los escondites. En cada nivel hay algo que resolver y algo que os busca. Y cuanto más bajáis, más se parece a vosotros.
+Despertáis en un pasillo amarillo que zumba, con un traje, un casco y una linterna. Solo hay una dirección: abajo. Un aparcamiento hundido, un hotel que no acaba, un hospital donde algo imita a tus amigos. En cada nivel hay algo que resolver y algo que os busca. Y cuanto más bajáis, más se parece a vosotros.
 
-<img src="diseno/cifras.jpg" alt="33 niveles, de 1 a 6 jugadores, 25 criaturas y 3 finales">
+<img src="diseno/cifras.jpg" alt="33 niveles, de 1 a 6 jugadores, 26 criaturas y 3 finales">
 
 ## Tráiler
 
@@ -37,7 +37,7 @@ Al pulsar se descarga entero en 720p (1,5 GB). En 1080p a 60 FPS va en cuatro pa
 <table>
 <tr>
 <td width="33%"><img align="top" src="criaturas/animador.jpg" alt="El Animador"></td>
-<td width="33%"><img align="top" src="criaturas/celador.jpg" alt="El Celador"></td>
+<td width="33%"><img align="top" src="criaturas/cambiaformas.jpg" alt="El Cambiaformas"></td>
 <td width="33%"><img align="top" src="criaturas/largo.jpg" alt="El Largo"></td>
 </tr>
 <tr>
@@ -46,7 +46,7 @@ Al pulsar se descarga entero en 720p (1,5 GB). En 1080p a 60 FPS va en cuatro pa
 <td width="33%"><img align="top" src="criaturas/escucha.jpg" alt="El Que Escucha"></td>
 </tr>
 <tr>
-<td width="33%"><img align="top" src="criaturas/colgado.jpg" alt="El Colgado"></td>
+<td width="33%"><img align="top" src="criaturas/vacio.jpg" alt="El Vacío"></td>
 <td width="33%"><img align="top" src="criaturas/quebaja.jpg" alt="La Que Baja"></td>
 <td width="33%"><img align="top" src="criaturas/alcaide.jpg" alt="El Alcaide"></td>
 </tr>
@@ -58,7 +58,7 @@ Al pulsar se descarga entero en 720p (1,5 GB). En 1080p a 60 FPS va en cuatro pa
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="muestras/hospital.mp4"><img src="muestras/hospital.gif" alt="Hospital, ala norte"></a><br><b>Horario de visitas</b><br>El Celador revisa los escondites. Cambiad de sitio.</td>
+<td width="33%" valign="top"><a href="muestras/hospital.mp4"><img src="muestras/hospital.gif" alt="Hospital, ala norte"></a><br><b>Horario de visitas</b><br>Ese compañero que os habla no es vuestro compañero.</td>
 <td width="33%" valign="top"><a href="muestras/cumpleanos.mp4"><img src="muestras/cumpleanos.gif" alt="Feliz cumpleaños"></a><br><b>Yo siempre cuento</b><br>El Animador también quiere jugar.</td>
 <td width="33%" valign="top"><a href="muestras/hotel.mp4"><img src="muestras/hotel.gif" alt="El pasillo del hotel"></a><br><b>No molesten</b><br>La Camarera llama tres veces. No le respondas.</td>
 </tr>
@@ -85,6 +85,17 @@ Al pulsar se descarga entero en 720p (1,5 GB). En 1080p a 60 FPS va en cuatro pa
 - **Se adapta a cuántos sois.** Los 33 niveles se pueden pasar en solitario o en grupo.
 
 Los controles y los consejos están en [Cómo se juega](docs/COMO_JUGAR.md).
+
+## Lo que trae la 2.3
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="muestras/vacio.mp4"><img src="muestras/vacio.gif" alt="Un agujero negro lleno de ojos flotando en el nivel 0"></a><br><b>El Vacío, en el nivel 0.</b> Flota y casi no suena. Si te acercas demasiado, te absorbe.</td>
+<td width="50%" valign="top"><a href="muestras/hospital.mp4"><img src="muestras/hospital.gif" alt="Un compañero corre hacia ti y se transforma"></a><br><b>El Cambiaformas, en el hospital.</b> Tiene la cara de un compañero y os llama con vuestras voces. Cuando corre hacia ti, enseña la suya.</td>
+</tr>
+</table>
+
+Cada criatura mata a su manera, el sonido es nuevo entero y los 33 niveles están repasados sitio por sitio. Está hecha y en pruebas: en cuanto las pase, se descarga aquí. La lista entera está en [Versiones](docs/VERSIONES.md).
 
 ## Lo nuevo de la 2.2
 
