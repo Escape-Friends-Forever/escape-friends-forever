@@ -86,7 +86,16 @@ Al pulsar se descarga entero en 720p (1,5 GB). En 1080p a 60 FPS va en cuatro pa
 
 Los controles y los consejos están en [Cómo se juega](docs/COMO_JUGAR.md).
 
-## Lo nuevo de la 2.3
+## Lo nuevo de la 2.4
+
+- **En diez idiomas.** Se elige con su bandera en el menú: español, inglés, chino, ruso, portugués de Brasil, alemán, francés, japonés, coreano y polaco. Las voces siguen en español, con subtítulos.
+- **Opciones para gráficas NVIDIA.** Reflex y trazado de rayos, en la pestaña de imagen.
+- **Grabaciones reales** en el sonido de los 33 niveles y de las criaturas.
+- **Nivel 1 arreglado.** En la 2.3 una pared tapaba la salida. Si la tenéis, cambiadla por esta.
+
+La lista entera está en [Versiones](docs/VERSIONES.md).
+
+## Lo que trajo la 2.3
 
 <table>
 <tr>

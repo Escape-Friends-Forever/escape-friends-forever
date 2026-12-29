@@ -2,16 +2,23 @@
 
 Qué ha cambiado en cada una, de la más nueva a la más antigua. Para jugar juntos, todos tenéis que llevar la misma. Solo se puede descargar la última.
 
-## Próxima versión
+## 2.4
 
-Lo que ya está hecho y todavía no se puede descargar:
+29/12/2026 · 2,1 GB · [Descargar](../../../releases/tag/v2.4)
 
+Todos tenéis que instalarla: con versiones distintas no se puede entrar.
+
+- Arreglado el nivel 1: en la 2.3 una pared tapaba la salida detrás de la persiana y no se podía terminar. Después se han recorrido andando los 33 niveles con un jugador automático y todos tienen salida.
 - El juego en diez idiomas, con su bandera en el menú: español, inglés, chino, ruso, portugués de Brasil, alemán, francés, japonés, coreano y polaco. Las voces siguen en español, con subtítulos. En una misma partida cada uno puede jugar en el suyo.
 - Opciones para gráficas NVIDIA: Reflex, que hace que el juego responda antes al ratón, y encender o apagar el trazado de rayos.
+- Grabaciones reales mezcladas en el ambiente de los 33 niveles y en las criaturas.
+- Nivel 24: los símbolos de las celdas se ven bien. En la 2.3 salían todos como un palo.
+- Las notas largas se leen enteras. Antes se cortaban por abajo.
+- Nivel 16: un cartel que quedaba escondido detrás de los botones ya se ve.
 
 ## 2.3
 
-29/12/2026 · 2,1 GB · [Descargar](../../../releases/tag/v2.3)
+29/12/2026 · 2,1 GB · ya no se descarga
 
 Todos tenéis que instalarla: con versiones distintas no se puede entrar.
 
